@@ -9,5 +9,7 @@ class student:
        
 student1= ("Arthut","Black water")
 student1.details()
+print("Good man arthut morgan")
+print("FAH NAWWW")
         
         

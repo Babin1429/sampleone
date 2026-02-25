@@ -14,4 +14,5 @@ elif(method =="multiply"):
 elif(method=="Divde"):
     print(div)
 else:
-    print("I dunno")
+    print("GOD KNOWS")
+    print("HELL YAA")
