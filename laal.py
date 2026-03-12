@@ -10,4 +10,3 @@ class student:
 
 student1 = student("Arthur", "Marston household")
 student1.details()
-print("power")
